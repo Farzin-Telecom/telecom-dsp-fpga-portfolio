@@ -1,0 +1,49 @@
+=== FIR FILTER SIMULATION START ===
+--- IMPULSE RESPONSE (x_in = 32767 for 1 sample) ---
+cycle  0: y_out =      0 | valid = 1
+cycle  1: y_out =      0 | valid = 1
+cycle  2: y_out =   1637 | valid = 1
+cycle  3: y_out =   3276 | valid = 1
+cycle  4: y_out =   4914 | valid = 1
+cycle  5: y_out =   6553 | valid = 1
+cycle  6: y_out =   6553 | valid = 1
+cycle  7: y_out =   4914 | valid = 1
+cycle  8: y_out =   3276 | valid = 1
+cycle  9: y_out =   1637 | valid = 1
+cycle 10: y_out =      0 | valid = 1
+cycle 11: y_out =      0 | valid = 1
+cycle 12: y_out =      0 | valid = 1
+cycle 13: y_out =      0 | valid = 1
+cycle 14: y_out =      0 | valid = 1
+cycle 15: y_out =      0 | valid = 1
+cycle 16: y_out =      0 | valid = 1
+cycle 17: y_out =      0 | valid = 1
+cycle 18: y_out =      0 | valid = 1
+cycle 19: y_out =      0 | valid = 1
+--- SINE WAVE RESPONSE (200 samples) ---
+sine   0: x_in =      0 | y_out =      0
+sine   1: x_in =   5063 | y_out =      0
+sine   2: x_in =   9630 | y_out =      0
+sine   3: x_in =  13254 | y_out =      0
+sine   4: x_in =  15581 | y_out =    253
+sine   5: x_in =  16383 | y_out =    987
+sine   6: x_in =  15581 | y_out =   2385
+sine   7: x_in =  13254 | y_out =   4561
+sine   8: x_in =   9630 | y_out =   7303
+sine   9: x_in =   5063 | y_out =  10090
+sine  10: x_in =      0 | y_out =  12396
+sine  11: x_in =  -5063 | y_out =  13741
+sine  12: x_in =  -9630 | y_out =  13741
+sine  13: x_in = -13254 | y_out =  12396
+sine  14: x_in = -15581 | y_out =   9837
+sine  20: x_in =      0 | y_out = -12397
+sine  40: x_in =      0 | y_out = -12397
+sine  60: x_in =      0 | y_out = -12397
+sine  80: x_in =      0 | y_out = -12397
+sine 100: x_in =      0 | y_out = -12397
+sine 120: x_in =      0 | y_out = -12397
+sine 140: x_in =      0 | y_out = -12397
+sine 160: x_in =      0 | y_out = -12397
+sine 180: x_in =      0 | y_out = -12397
+=== SIMULATION FINISHED SUCCESSFULLY ===
+testbench.sv:78: $finish called at 2256000 (1ps)

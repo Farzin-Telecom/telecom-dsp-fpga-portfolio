@@ -1,0 +1,11 @@
+=== 8-POINT FFT (DIF) OUTPUT (normalized by 1/8) ===
+X[0] =      0 + j(     0)
+X[1] =      0 + j(     0)
+X[2] =  16384 + j(     0)
+X[3] =      0 + j(     0)
+X[4] =      0 + j(     0)
+X[5] =      0 + j(     0)
+X[6] =      0 + j(     0)
+X[7] =      0 + j(     0)
+=== FFT SIMULATION FINISHED ===
+testbench.sv:61: $finish called at 66000 (1ps)
